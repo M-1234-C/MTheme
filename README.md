@@ -2,26 +2,30 @@
 
 **Make your Android phone feel like yours.**
 
-MTheme is an Android customization platform that brings together an interactive **Dynamic Island**, a customizable **home-screen Dock**, themed **widgets**, live information, and an expanding set of personalization tools.
+MTheme is an Android customization platform that brings together an interactive **Dynamic Island**, a customizable **home-screen Dock**, themed **widgets**, live information, and a growing set of personalization tools.
 
-It is designed to enhance the launcher you already use—not force you to replace it. Keep your stock or favourite third-party launcher and add MTheme's features on top. If you prefer a more integrated home-screen experience, MTheme is also expanding to include an **optional MTheme Launcher**.
+It is designed to enhance the launcher you already use, not force you to replace it. Keep your stock or favourite third-party launcher and add MTheme's features on top. If you prefer a more integrated home screen, try the **optional, experimental MTheme Launcher**.
 
 > **Your Android. Your layout. Your choice.**
 
 ---
 
+## 🆕 What's new in v2.3
+
+- **Sports Dynamic Island fixed:** tapping a live match now opens it, even if your finger moves slightly.
+- **Tilt clock and Night dock:** a full-screen landscape clock and a charging screen saver.
+- **Bigger Launcher:** home-screen effects, resizable folders, app editing, notification dots and more.
+- **Stability:** general improvements, no more Island flicker on navigation or download updates, and better Launcher handling after a restart.
 
 ## ✨ Why MTheme?
 
-Android offers plenty of ways to personalize a phone, but the experience can be spread across different apps, widgets, settings and manufacturer features. MTheme brings several of those pieces together under one visual system.
+Android offers plenty of ways to personalize a phone, but they are often spread across different apps, widgets, settings and manufacturer features. MTheme brings several of them together under one visual system.
 
 - **Stay informed:** See music, calls, notifications, sports and other activities through the Dynamic Island.
 - **Create a consistent look:** Coordinate the Island, Dock, widgets, colours and themes.
 - **Make it yours:** Adjust appearance, positioning, size, blur, transparency and accent colours.
-- **Keep your home screen:** MTheme is designed to work with your existing launcher.
-- **Choose how much to customize:** Use the Island, Dock and widgets independently, or explore the optional MTheme Launcher as it develops.
-
-MTheme adds a customizable layer to Android while leaving your existing home-screen experience in your hands.
+- **Keep your home screen:** MTheme works with your existing launcher.
+- **Choose how much to customize:** Use the Island, Dock and widgets independently, or explore the optional MTheme Launcher.
 
 ## ✨ Features
 
@@ -29,28 +33,29 @@ MTheme adds a customizable layer to Android while leaving your existing home-scr
 - Customizable home-screen Dock.
 - Home-screen widgets for sports, weather, time, calendar, music, devices, photos, activity, system information and search.
 - Themes, colour controls and reusable customization profiles.
-- Automatic profile rotation and backup/restore for supported data.
-- Live sports information and weather features that use an internet connection.
-- Layout adjustments for different camera positions and foldable displays.
-- Optional MTheme Launcher for users who want to try a more integrated home-screen experience.
+- Automatic profile rotation and backup/restore.
+- Tilt clock and Night dock.
+- Live sports and weather (internet required).
+- Layout adjustments for different camera positions and foldables.
+- Optional MTheme Launcher.
 
-Feature availability can vary by Android version, device manufacturer, installed apps and granted permissions.
+Feature availability can vary by Android version, manufacturer, installed apps and granted permissions.
 
 ## Dynamic Island
 
-Bring a live, animated island to your Android phone. The Island can appear around the front camera area and expand to show supported activities.
+The Island appears around the front camera area and expands to show supported activities.
 
 ### Supported activities
 
 - **Music:** Track, artist, album artwork and playback controls.
 - **Calls:** Incoming-call information and supported call actions.
-- **Timers and alarms:** Keep active countdowns and alarms visible.
-- **Navigation, rides and deliveries:** Show supported trip or delivery information.
-- **Live sports:** Follow supported matches with scores, teams and match time.
-- **Notifications:** View incoming notifications and reply where the notification supports it.
-- **Charging and Bluetooth:** See charging and supported connection events.
-- **Screen recording, hotspot and VPN:** Show supported device activity.
-- **Privacy indicators:** Display indicators when an app uses the microphone or camera.
+- **Timers and alarms:** Active countdowns and alarms.
+- **Navigation, rides and deliveries:** Supported trip or delivery information.
+- **Live sports:** Scores, teams and match time.
+- **Notifications:** Incoming notifications, with replies where supported.
+- **Charging and Bluetooth:** Charging and supported connection events.
+- **Screen recording, hotspot and VPN:** Supported device activity.
+- **Privacy indicators:** Shown when an app uses the microphone or camera.
 
 ### Multiple activities
 
@@ -61,224 +66,161 @@ When more than one activity is active, tap the Island to switch between them. Na
 - Configure the Island for different camera positions and screen layouts.
 - Use separate layouts for foldable cover and inner displays.
 - The Island can hide while the always-on display is active.
-- Lock-screen support uses the required Android accessibility functionality.
+- Lock-screen support uses Android's accessibility functionality.
 
-Some activities depend on notifications or other information provided by Android and supported apps.
+Some activities depend on information provided by Android and supported apps.
 
 ## Dock
 
-Add a matching visual background beneath your home-screen app icons without replacing your launcher.
+Add a matching visual background beneath your home-screen icons without replacing your launcher.
 
-- Choose appearance styles and colours.
-- Customize the look to complement your wallpaper and home screen.
+- Choose appearance styles and colours to suit your wallpaper.
 - Designed to recover if Android closes its background service.
-- Includes handling for supported launcher behaviour and home-screen editing.
-- Uses a wallpaper-based rendering approach rather than requiring a permanent floating overlay.
-
-The Dock is intended to complement your existing home screen.
+- Handles supported launcher behaviour and home-screen editing.
+- Drawn on the wallpaper, so it needs no permanent floating overlay.
 
 ## Home-screen Widgets
-
-MTheme includes widgets designed to share its visual style.
 
 | Widget | What it provides |
 |---|---|
 | **Sports** | Live and upcoming matches across supported sports and leagues. |
-| **Weather** | Current conditions and access to hourly forecasts, air quality and weather animations. |
+| **Weather** | Current conditions, with hourly forecasts, air quality and animations. |
 | **Time** | Clock widgets, including a digital clock. |
-| **Time + Weather** | Time and weather information together. |
+| **Time + Weather** | Time and weather together. |
 | **Clock & Calendar** | An analogue clock and monthly calendar. |
 | **Agenda** | Upcoming calendar events. |
-| **Spotify** | Album artwork, track details, progress and playback controls in two styles. |
-| **Devices** | Phone battery and connected Bluetooth accessory information where available. |
-| **Photo** | A customizable home-screen picture frame. |
+| **Spotify** | Artwork, track details, progress and controls in two styles. |
+| **Devices** | Phone battery and Bluetooth accessory information where available. |
+| **Photo** | A customizable picture frame. |
 | **Activity** | Steps and fitness progress in two styles. |
-| **System** | Useful phone information and a more detailed system page. |
+| **System** | Phone information and a detailed system page. |
 | **Search** | A Chrome-style search bar with voice search. |
 
-Add widgets using your launcher's widget picker. The available widget options and behaviour may depend on the launcher and Android version.
+Add widgets using your launcher's widget picker. Options and behaviour may depend on the launcher and Android version.
+
+## 🕰️ Tilt clock and Night dock
+
+For phones only (not tablets or unfolded screens).
+
+- **Tilt clock:** On the MTheme Launcher home screen, lean your phone on its side. You get the time (digital or analog), calendar, next alarm, battery, weather if set up, and the current song.
+- **Night dock:** The same clock as an Android screen saver while charging. Pick a start time under **Effects → Night dock**; it dims through the night and brightens before your morning alarm.
 
 ## 🎨 Themes and customization
 
 ### Appearance styles
 
-Choose between three main visual styles:
-
-- **Frosted Glass** – a soft, blurred glass appearance.
-- **Liquid Glass** – a translucent, glass-inspired appearance.
-- **Solid** – a clean, solid-colour design.
+- **Frosted Glass:** a soft, blurred glass look.
+- **Liquid Glass:** a translucent, glass-inspired look.
+- **Solid:** a clean, solid-colour design.
 
 ### Themes and colours
 
 - Ready-made themes, including Midnight Glass, Arctic Glass, Dark Titanium and Crystal.
 - Create and save custom themes.
 - Choose from a shared palette of 24 colours.
-- Adjust position, size, blur, opacity and accent colours.
-- Preview appearance changes as you customize.
-
-Themes help keep the Dynamic Island, Dock and widgets visually consistent.
+- Adjust position, size, blur, opacity and accent colours, with a live preview.
 
 ### Profiles and automatic rotation
 
-Keep different setups instead of rebuilding your appearance every time.
-
 - Create and manage up to **12 customization profiles**.
-- Save different themes and configurations.
-- Rotate profiles daily, weekly or monthly.
-- Set the time for scheduled changes; rotation runs at 1:00 AM local time.
-- Configure weekly rotation by weekday and monthly rotation by day.
+- Rotate daily, weekly or monthly, at a time you choose.
+- Pick the weekday for weekly rotation or the day for monthly rotation.
 
 ### Backup and restore
 
-MTheme includes backup and restore for supported settings and customization data.
-
-- Back up settings and themes.
-- Preserve Carousel configuration and supported assets.
-- Restore a previous setup.
-- Newer backup formats are supported while maintaining compatibility with older backup versions.
+- Back up settings, themes, Carousel profiles and supported assets.
+- Includes Launcher settings, custom widgets and wallpaper presets.
+- Older backup versions remain supported.
 
 ## ⚽🌦️ Live sports and weather
 
 ### Live sports
 
-Follow teams and competitions across supported sports, including:
+Follow soccer, basketball, American football, hockey and baseball. Competitions include the Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Champions League, Europa League, World Cup, Ekstraklasa, MLS, NBA, NFL, NHL, MLB, NCAA and various domestic cups and lower divisions.
 
-- Soccer
-- Basketball
-- American football
-- Hockey
-- Baseball
-
-Supported competitions include the Premier League, La Liga, Bundesliga, Serie A, Ligue 1, Champions League, Europa League, World Cup, Ekstraklasa, MLS, NBA, NFL, NHL, MLB, NCAA and various domestic cups and lower divisions.
-
-You can view live scores and match information in the Sports widget and supported live match information in the Dynamic Island. MTheme can also mirror supported live match information from FotMob notifications when you are already tracking a match in FotMob.
-
-Sports information requires an internet connection.
+See scores in the Sports widget and live match information in the Dynamic Island. MTheme can also mirror match information from FotMob notifications for matches you already track there.
 
 ### Weather
 
-The Weather widget shows current conditions. Open its detailed page for:
+The Weather widget shows current conditions. Its detail page adds hourly forecasts, air quality and animated skies.
 
-- Hourly forecasts.
-- Air-quality information.
-- Animated skies that reflect weather conditions.
-
-Weather information requires an internet connection.
+Sports and weather require an internet connection.
 
 ## 🏠 Optional MTheme Launcher
 
-MTheme's core experience is designed to work with your existing Android launcher. You do not need to switch launchers to use the Dynamic Island, Dock or widgets.
+You do not need to switch launchers to use the Island, Dock or widgets. For a more unified home screen, you can try the MTheme Launcher. It is **experimental and still under construction**.
 
-For users who want a more unified home-screen experience, MTheme is expanding to include its own optional launcher. The goal is to bring MTheme's customization, Dock and home-screen experience closer together while keeping the choice in the user's hands.
-
-The launcher is an additional option—not a requirement for using MTheme. Its feature set and availability may evolve as development continues.
+- Page transitions, wallpaper dim, Dock colour glow, icon opacity and name size.
+- Copy the Dock theme to your widgets.
+- Folders in more sizes, resized by dragging.
+- Edit app names and icons, or hide apps from the drawer.
+- Notification dots, double tap to sleep, widget Undo and voice search.
 
 ## 📱 Device compatibility
 
-MTheme is designed for **Android 13 or newer**, particularly devices with a front-camera punch-hole.
-
-### Built-in layout support
+MTheme is designed for **Android 13 or newer**, particularly phones with a front-camera punch-hole.
 
 | Device | Support |
 |---|---|
 | **Google Pixel** | Preset layout for centred punch-hole cameras. |
-| **Google Pixel Fold** | Separate cover and inner-display layouts, with fold animations. |
-| **Oppo** | Automatic camera-position detection for supported left, centre and right layouts. |
-| **Nothing** | Preset layout. |
-| **Motorola** | Preset layout. |
-| **RedMagic** | Dedicated support for its under-display camera and RedMagic OS behaviour. |
+| **Google Pixel Fold** | Separate cover and inner layouts, with fold animations. |
+| **Oppo** | Automatic detection of left, centre and right camera layouts. |
+| **RedMagic** | Dedicated support for its under-display camera and RedMagic OS. |
 
-### Custom layouts
+Samsung, Xiaomi, OnePlus, Realme, Vivo and other devices can use the **Custom** layout to move and resize the Island. Foldables keep separate cover and inner layouts, and you can set the device type manually if detection is wrong.
 
-Samsung, Xiaomi, OnePlus, Realme, Vivo and other Android devices can use the **Custom** layout. You can manually move and resize the Island to fit your camera. MTheme also uses camera-position information supplied by the system to help with placement.
-
-The app includes battery-optimization guides for many manufacturers. Depending on the device, you may need to adjust battery settings to keep background features running reliably.
-
-### Foldable devices
-
-- Separate layouts are saved for cover and inner displays.
-- The Island adjusts when the phone is folded or unfolded.
-- Fold animations help maintain a consistent experience.
-- Device type can be selected manually if automatic detection is incorrect.
-
-### Compatibility notes
-
-Some manufacturers provide their own Dynamic Island-style features. These may overlap with MTheme, and the experience can vary by device.
-
-Phones without a traditional front-camera cutout—including under-display camera devices—or with cameras far from the top centre may need additional manual configuration.
-
-If you test MTheme on a device that is not listed, consider opening an issue with the device model, Android version and details of what works or needs adjustment.
+Some manufacturers have their own Island-style features, which may overlap with MTheme. Phones without a traditional cutout, or with cameras far from the top centre, may need manual setup. If you test an unlisted device, please open an issue with the model, Android version and what works.
 
 ## 🚀 Getting started
 
 1. Install MTheme and open the app.
-2. Grant the permissions required for the features you want to use.
-3. Select a device layout or choose the Custom layout.
+2. Grant the permissions for the features you want.
+3. Select a device layout, or choose Custom.
 4. Adjust the Island's position and size if needed.
-5. Choose a theme and customize its appearance.
-6. Add MTheme widgets through your launcher's widget picker.
-7. Customize your home screen and enjoy!
+5. Choose a theme.
+6. Add widgets through your launcher's widget picker.
 
-**Tip:** If your device aggressively closes background apps, follow the in-app battery-optimization guidance. Adjusting battery optimization may help the Dynamic Island remain active.
+**Tip:** If your device closes background apps aggressively, follow the in-app battery-optimization guide.
 
 ## Permissions
 
-MTheme requests permissions for specific features. The app explains the relevant permissions when needed.
-
 | Permission | Why it is used |
 |---|---|
-| **Display over other apps** | Displays the Dynamic Island above other applications. |
-| **Notification access** | Provides notification, music and live-activity information. |
-| **Accessibility service** | Supports the Island on the lock screen and detects the Dock editing page in supported launchers. It does not read other apps' screen contents or send screen data anywhere. |
-| **Usage access** | Helps identify which app is currently in the foreground. |
-| **Bluetooth** | Displays connected Bluetooth devices and battery information where available. |
-| **Calendar** | Supplies events for the Agenda widget. |
-| **Activity recognition** | Provides activity and step information for Activity widgets. |
-| **Internet** | Fetches weather and sports information. |
+| **Display over other apps** | Shows the Dynamic Island above other apps. |
+| **Notification access** | Notifications, music, live activities and notification dots. |
+| **Accessibility service** | Lock-screen Island, Dock editing detection, double tap to sleep and the fold effect, which takes a screenshot that stays in memory and is never saved or sent. |
+| **Usage access** | Identifies the app in the foreground. |
+| **Bluetooth** | Connected devices and battery information. |
+| **Calendar** | Events for the Agenda widget. |
+| **Activity recognition** | Steps for Activity widgets. |
+| **Alarm** | Alarm-related actions. |
+| **Write secure settings** (optional, via adb) | Turns on Battery Saver from the home screen. |
+| **Internet** | Weather and sports information. |
 
-Only grant permissions for features you want to use. Some features will not work without their required permissions.
+Only grant permissions for features you want to use.
 
 ## 🔒 Privacy
 
-MTheme is designed around an **offline-first approach**. Most functionality runs locally on your device.
+MTheme follows an **offline-first approach**.
 
-- No accounts.
-- No advertisements.
-- No analytics or tracking.
+- No accounts, advertisements, analytics or tracking.
 - Settings and customization data are stored locally.
-- Internet access is used for features that need online information, including Weather and Live Sports.
-- Other features are designed to operate locally without requiring internet access.
-
-The goal is to provide useful customization without unnecessary data collection or network activity.
+- Internet access is used for online features such as Weather and Live Sports.
 
 ## 🌍 Languages
 
-MTheme includes seven languages:
+English, Polish, German, Spanish, French, Italian, Portuguese, Ukrainian, Russian, Czech, Slovak and Romanian.
 
-- English
-- Polish
-- German
-- Spanish
-- French
-- Italian
-- Portuguese
-
-**Translation status:** English, Polish, German and Spanish have been personally checked. French, Italian and Portuguese are included but have not been fully verified, so some translation errors or incomplete translations may remain.
+**Translation status:** English, Polish, German and Spanish have been personally checked. The others have not been fully verified and may contain errors or missing text.
 
 ## 💬 Feedback and contributions
 
-Found a bug, have a feature idea, or want to report how MTheme works on your device?
-
-Please open a GitHub issue. When reporting a compatibility problem, include (if possible):
+Found a bug or have an idea? Please open a GitHub issue and include, if possible:
 
 - Device manufacturer and model.
 - Android version.
-- The MTheme feature involved.
-- Steps to reproduce the issue.
-- Screenshots or a short screen recording, if useful and safe to share.
-
-Device reports, suggestions and feedback help improve MTheme for everyone.
+- The feature involved.
+- Steps to reproduce.
+- Screenshots or a short recording, if safe to share.
 
 ---
-
-**Built with passion for Android customization. Always evolving.**
